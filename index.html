@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil – Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Navigation fixe -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/70 backdrop-blur border-b border-white/10">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-extrabold bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent focus:outline-none focus:ring-2 focus:ring-orange-400 rounded">Dakar Découverte</a>
+      <ul class="flex items-center gap-1 sm:gap-3 text-sm">
+        <li><a href="lieux.html" class="px-3 py-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition focus:outline-none focus:ring-2 focus:ring-orange-400">Lieux</a></li>
+        <li><a href="proposer.html" class="px-4 py-2 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 font-semibold text-white hover:from-orange-400 hover:to-pink-400 transition focus:outline-none focus:ring-2 focus:ring-white">Proposer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero avec image de fond -->
+  <section class="relative min-h-screen flex items-center justify-center text-center px-4 bg-cover bg-center"
+           style="background-image: url('https://commons.wikimedia.org/wiki/Special:FilePath/Ile_goree1.jpg?width=1600');">
+    <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-indigo-950/60 to-slate-950"></div>
+    <div class="relative max-w-3xl">
+      <p class="uppercase tracking-widest text-orange-300 text-sm font-semibold mb-4">Région de Dakar · Sénégal</p>
+      <h1 class="text-4xl sm:text-6xl font-black leading-tight mb-6">Explorez les trésors de <span class="bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent">Dakar</span></h1>
+      <p class="text-slate-300 text-lg mb-10">Culture, plages, nature et bonnes tables : parcourez les lieux, consultez les fiches et partagez vos adresses préférées.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="lieux.html" class="px-8 py-4 rounded-full font-bold bg-gradient-to-r from-orange-500 to-pink-500 hover:scale-105 hover:shadow-lg hover:shadow-orange-500/30 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir les lieux</a>
+        <a href="proposer.html" class="px-8 py-4 rounded-full font-bold border border-white/40 hover:bg-white/10 transition focus:outline-none focus:ring-4 focus:ring-white/40">Proposer un lieu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Présentation -->
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+        <p class="text-3xl mb-2">🔎</p>
+        <h2 class="font-bold text-lg mb-1">Parcourir</h2>
+        <p class="text-slate-400 text-sm">Une liste de lieux présentés sous forme de cartes, par catégorie.</p>
+      </div>
+      <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+        <p class="text-3xl mb-2">📍</p>
+        <h2 class="font-bold text-lg mb-1">Découvrir</h2>
+        <p class="text-slate-400 text-sm">Une fiche détaillée avec adresse, description et horaires.</p>
+      </div>
+      <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+        <p class="text-3xl mb-2">✍️</p>
+        <h2 class="font-bold text-lg mb-1">Partager</h2>
+        <p class="text-slate-400 text-sm">Proposez un lieu que vous aimez pour l'ajouter à la liste.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lieux à la une -->
+  <section class="max-w-6xl mx-auto px-4 pb-20">
+    <div class="flex items-end justify-between mb-8">
+      <h2 class="text-3xl font-extrabold">À la une</h2>
+      <a href="lieux.html" class="text-orange-400 hover:text-orange-300 hover:underline text-sm focus:outline-none focus:ring-2 focus:ring-orange-400 rounded">Tout voir →</a>
+    </div>
+
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <article class="group rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ile_goree1.jpg?width=800" alt="Île de Gorée" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2">
+          <h3 class="text-xl font-bold">Île de Gorée</h3>
+          <p class="text-sm text-slate-400">📍 Île de Gorée, Dakar</p>
+          <p class="text-sm text-slate-300">Île historique classée à l'UNESCO, célèbre pour la Maison des Esclaves.</p>
+          <a href="lieu-ile-de-goree.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="group rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monument_renaissance.jpg?width=800" alt="Monument de la Renaissance africaine" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2">
+          <h3 class="text-xl font-bold">Monument de la Renaissance africaine</h3>
+          <p class="text-sm text-slate-400">📍 Ouakam, Dakar</p>
+          <p class="text-sm text-slate-300">Statue monumentale offrant une vue panoramique sur la ville.</p>
+          <a href="lieu-monument-renaissance.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <article class="group rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LacRose1.jpg?width=800" alt="Lac Rose (Retba)" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-pink-500 text-xs font-bold px-3 py-1 rounded-full">Nature</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2">
+          <h3 class="text-xl font-bold">Lac Rose (Retba)</h3>
+          <p class="text-sm text-slate-400">📍 Retba, Niaga</p>
+          <p class="text-sm text-slate-300">Lac aux eaux roses, connu pour sa forte salinité et l'extraction du sel.</p>
+          <a href="lieu-lac-rose.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 text-center text-sm text-slate-500 py-6">
+    © 2026 Dakar Découverte – TP Tailwind CSS · Photos : Wikimedia Commons
+  </footer>
+</body>
+</html>
