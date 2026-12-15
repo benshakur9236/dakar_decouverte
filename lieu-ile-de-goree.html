@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Île de Gorée – Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/70 backdrop-blur border-b border-white/10">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-extrabold bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent focus:outline-none focus:ring-2 focus:ring-orange-400 rounded">Dakar Découverte</a>
+      <ul class="flex items-center gap-1 sm:gap-3 text-sm">
+        <li><a href="lieux.html" class="px-3 py-2 rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition focus:outline-none focus:ring-2 focus:ring-orange-400">Lieux</a></li>
+        <li><a href="proposer.html" class="px-4 py-2 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 font-semibold text-white hover:from-orange-400 hover:to-pink-400 transition focus:outline-none focus:ring-2 focus:ring-white">Proposer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pt-28 pb-20">
+    <article class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+      <div class="relative overflow-hidden rounded-3xl h-72 sm:h-96 lg:h-auto lg:w-1/2 bg-gradient-to-br from-orange-500 to-pink-600">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ile_goree1.jpg?width=1200" alt="Île de Gorée" onerror="this.style.display='none'" class="w-full h-full object-cover">
+        <span class="absolute top-4 left-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
+      </div>
+
+      <div class="flex flex-col gap-5 lg:w-1/2">
+        <h1 class="text-4xl sm:text-5xl font-black">Île de <span class="bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent">Gorée</span></h1>
+        <p class="text-slate-400">📍 Île de Gorée, Dakar</p>
+        <p class="text-slate-300 leading-relaxed">Gorée est une petite île située à quelques minutes en bateau de Dakar. Classée au patrimoine mondial de l'UNESCO, elle est surtout connue pour la Maison des Esclaves, un lieu de mémoire de la traite atlantique. On s'y promène sans voiture, dans des ruelles colorées bordées de maisons coloniales, de galeries d'art et de petits musées.</p>
+
+        <div class="rounded-3xl bg-white/5 border border-white/10 p-6">
+          <h2 class="font-bold text-lg mb-3">🕒 Horaires</h2>
+          <ul class="text-sm text-slate-300 space-y-2">
+            <li class="flex justify-between gap-4"><span>Traversée en chaloupe</span><span>Plusieurs départs par jour</span></li>
+            <li class="flex justify-between gap-4"><span>Maison des Esclaves</span><span>En journée</span></li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-3">Horaires indicatifs, à vérifier avant la visite.</p>
+        </div>
+
+        <a href="lieux.html" class="mt-2 self-start px-8 py-3 rounded-full font-semibold bg-gradient-to-r from-orange-500 to-pink-500 hover:scale-105 transition focus:outline-none focus:ring-4 focus:ring-orange-300">← Retour à la liste</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-white/10 text-center text-sm text-slate-500 py-6">
+    © 2026 Dakar Découverte – TP Tailwind CSS · Photos : Wikimedia Commons
+  </footer>
+</body>
+</html>
