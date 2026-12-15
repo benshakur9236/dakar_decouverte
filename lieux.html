@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les lieux – Dakar Découverte</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Navigation fixe -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/70 backdrop-blur border-b border-white/10">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-extrabold bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent focus:outline-none focus:ring-2 focus:ring-orange-400 rounded">Dakar Découverte</a>
+      <ul class="flex items-center gap-1 sm:gap-3 text-sm">
+        <li><a href="lieux.html" class="px-3 py-2 rounded-full text-white bg-white/10 focus:outline-none focus:ring-2 focus:ring-orange-400">Lieux</a></li>
+        <li><a href="proposer.html" class="px-4 py-2 rounded-full bg-gradient-to-r from-orange-500 to-pink-500 font-semibold text-white hover:from-orange-400 hover:to-pink-400 transition focus:outline-none focus:ring-2 focus:ring-white">Proposer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pt-28 pb-20">
+
+    <!-- Titre -->
+    <div class="mb-10 text-center sm:text-left">
+      <p class="uppercase tracking-widest text-orange-300 text-sm font-semibold mb-2">Région de Dakar</p>
+      <h1 class="text-4xl sm:text-5xl font-black mb-3">Les <span class="bg-gradient-to-r from-orange-400 to-pink-500 bg-clip-text text-transparent">lieux</span> à découvrir</h1>
+      <p class="text-slate-400 max-w-2xl">Six adresses à ne pas manquer : culture, nature, plage, marché et bonne table.</p>
+    </div>
+
+    <!-- Grille : 1 colonne mobile, 2 tablette, 3 ordinateur -->
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+      <!-- 1. Gorée -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-orange-500 to-pink-600">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ile_goree1.jpg?width=800" alt="Île de Gorée" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Île de Gorée</h2>
+          <p class="text-sm text-slate-400">📍 Île de Gorée, Dakar</p>
+          <p class="text-sm text-slate-300 flex-1">Île historique classée à l'UNESCO, célèbre pour la Maison des Esclaves.</p>
+          <a href="lieu-ile-de-goree.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <!-- 2. Monument -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-orange-500 to-pink-600">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Monument_renaissance.jpg?width=800" alt="Monument de la Renaissance africaine" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-orange-500 text-xs font-bold px-3 py-1 rounded-full">Culture</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Monument de la Renaissance africaine</h2>
+          <p class="text-sm text-slate-400">📍 Ouakam, Dakar</p>
+          <p class="text-sm text-slate-300 flex-1">Statue monumentale offrant une vue panoramique sur la ville.</p>
+          <a href="lieu-monument-renaissance.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <!-- 3. Lac Rose -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-pink-500 to-indigo-700">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LacRose1.jpg?width=800" alt="Lac Rose (Retba)" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-pink-500 text-xs font-bold px-3 py-1 rounded-full">Nature</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Lac Rose (Retba)</h2>
+          <p class="text-sm text-slate-400">📍 Retba, Niaga</p>
+          <p class="text-sm text-slate-300 flex-1">Lac aux eaux roses, connu pour sa forte salinité et l'extraction du sel.</p>
+          <a href="lieu-lac-rose.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <!-- 4. Ngor -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-sky-500 to-indigo-700">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ile_de_Ngor.jpg?width=800" alt="Plage de Ngor" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-sky-500 text-xs font-bold px-3 py-1 rounded-full">Plage</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Plage de Ngor</h2>
+          <p class="text-sm text-slate-400">📍 Ngor, Dakar</p>
+          <p class="text-sm text-slate-300 flex-1">Plage animée avec traversée en pirogue vers l'île de Ngor, idéale pour se baigner et regarder les surfeurs.</p>
+          <a href="lieu-plage-ngor.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <!-- 5. Soumbédioune -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-amber-500 to-rose-600">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Soumbedioune_Boats_(5405595088).jpg?width=800" alt="Marché de Soumbédioune" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-amber-500 text-xs font-bold px-3 py-1 rounded-full">Marché</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Marché de Soumbédioune</h2>
+          <p class="text-sm text-slate-400">📍 Corniche Ouest, Dakar</p>
+          <p class="text-sm text-slate-300 flex-1">Marché artisanal au bord de l'océan : sculptures, bijoux, tissus et poisson frais des pêcheurs.</p>
+          <a href="lieu-marche-soumbedioune.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+      <!-- 6. Chez Loutcha -->
+      <article class="group flex flex-col rounded-3xl overflow-hidden bg-slate-900 border border-white/10 hover:border-orange-400/60 hover:-translate-y-1 transition">
+        <div class="relative overflow-hidden h-56 bg-gradient-to-br from-orange-500 to-pink-600">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Plat_ceebu_jen.jpg/640px-Plat_ceebu_jen.jpg" alt="Thieboudienne, plat sénégalais" onerror="this.style.display='none'" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+          <span class="absolute top-4 left-4 bg-pink-500 text-xs font-bold px-3 py-1 rounded-full">Restaurant</span>
+        </div>
+        <div class="p-6 flex flex-col gap-2 flex-1">
+          <h2 class="text-xl font-bold">Chez Loutcha</h2>
+          <p class="text-sm text-slate-400">📍 Plateau, Dakar</p>
+          <p class="text-sm text-slate-300 flex-1">Restaurant réputé pour sa cuisine sénégalaise et capverdienne, dont le thieboudienne.</p>
+          <a href="lieu-chez-loutcha.html" class="mt-3 text-center py-3 rounded-full font-semibold bg-white/10 hover:bg-orange-500 transition focus:outline-none focus:ring-4 focus:ring-orange-300">Voir la fiche</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-white/10 text-center text-sm text-slate-500 py-6">
+    © 2026 Dakar Découverte – TP Tailwind CSS · Photos : Wikimedia Commons
+  </footer>
+</body>
+</html>
